@@ -38,6 +38,22 @@
       ],
       "license": "Apache-2.0",
       "icon": "compose-multiplatform.svg"
+    },
+    {
+      "id": "kuikly",
+      "name": "Kuikly",
+      "homepage": "https://kuikly.tds.qq.com/home",
+      "repo": "Tencent-TDS/KuiklyUI",
+      "tags": [
+        "native",
+        "declarative",
+        "android",
+        "ios",
+        "web",
+        "macos"
+      ],
+      "license": "License Terms of KuiklyUI",
+      "icon": "kuikly.svg"
     }
   ]
 }

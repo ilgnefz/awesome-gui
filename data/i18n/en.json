@@ -41,6 +41,7 @@
     "swing": "The lightweight widget set built into the JDK. No extra dependencies; ideal for maintaining legacy systems or writing zero-dependency utilities.",
     "swt": "Eclipse's native widget wrapper, calling system controls through JNI. Common for IDE-class applications and RCP plug-ins.",
     "compose-multiplatform": "Declarative Kotlin UI, self-rendered on desktop and sharing code with Android Jetpack Compose, with growing iOS and Web support.",
+    "kuikly": "Tencent TDS's Kotlin cross-platform UI framework: pages are written in its own DSL or standard Compose DSL, layout runs in the shared layer, and drawing goes through each platform's native widgets. One codebase covers Android, iOS, HarmonyOS, the web, and WeChat mini programs, and pages can be delivered dynamically for hot updates.",
     "pyqt-pyside-qt-for-python": "Python bindings for Qt with the most complete widget set and tooling. PyQt uses a GPL/commercial dual license; PySide is the official LGPL binding.",
     "tkinter": "Python's standard-library Tk binding. Zero install dependencies — great for teaching, small script windows and quick prototypes.",
     "kivy": "OpenGL self-rendered with built-in multi-touch support, packageable to Android and iOS. A good fit for touch and interactive display apps.",

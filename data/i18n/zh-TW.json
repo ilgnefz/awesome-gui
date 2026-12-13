@@ -41,6 +41,7 @@
     "swing": "JDK 內建的輕量元件集，無需額外依賴，適合維護存量系統或寫零依賴的小工具。",
     "swt": "Eclipse 使用的原生控制項包裝層，通過 JNI 呼叫系統控制項，IDE 類應用與 RCP 外掛的常用選擇。",
     "compose-multiplatform": "宣告式 Kotlin UI，桌面端自繪、可共享 Android/Jetpack Compose 程式碼，並逐步支援 iOS 與 Web。",
+    "kuikly": "騰訊 TDS 的 Kotlin 跨端 UI 框架：頁面用自研 DSL 或標準 Compose DSL 撰寫，版面在跨端層算好、繪製交給各平台原生控制項，一份程式碼涵蓋 Android、iOS、鴻蒙、Web 與微信小程式，頁面還能動態下發做熱更新。",
     "pyqt-pyside-qt-for-python": "Qt 的 Python 綁定，控制項與工具鏈最完整；PyQt 走 GPL/商業雙授權，PySide 為官方 LGPL 綁定。",
     "tkinter": "Python 標準庫自帶的 Tk 綁定，零安裝依賴，適合教學、指令稿小視窗與快速原型。",
     "kivy": "基於 OpenGL 自繪、原生支援多點觸控，可封裝到 Android/iOS，適合觸控與交互式展示類應用。",
