@@ -4,6 +4,20 @@
   "color": "#f1e05a",
   "frameworks": [
     {
+      "id": "arkui-x",
+      "name": "ArkUI-X",
+      "homepage": "https://gitee.com/arkui-x",
+      "repo": "https://gitee.com/arkui-x/app_framework",
+      "tags": [
+        "self-rendered",
+        "declarative",
+        "android",
+        "ios"
+      ],
+      "license": "Apache-2.0",
+      "icon": "arkui-x.png"
+    },
+    {
       "id": "capacitor",
       "name": "Capacitor",
       "homepage": "https://capacitorjs.com/",
@@ -204,6 +218,20 @@
       ],
       "license": "GPL-3.0 / Commercial",
       "icon": "slint.png"
+    },
+    {
+      "id": "uni-app-x",
+      "name": "Uni-app x",
+      "homepage": "https://doc.dcloud.net.cn/uni-app-x/",
+      "tags": [
+        "native",
+        "declarative",
+        "android",
+        "ios",
+        "web"
+      ],
+      "license": "Apache-2.0",
+      "icon": "uni-app-x.png"
     }
   ]
 }

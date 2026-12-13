@@ -118,7 +118,6 @@
     "dxui": "A cross-platform GUI framework in Go using self-rendered drawing for a consistent look.",
     "gotk3": "Go bindings for GTK 3, allowing native GTK desktop applications to be written in Go.",
     "cogent-core": "A full-stack Go framework for building desktop and web apps from one codebase with its own renderer.",
-    "vugu": "A Vue-inspired Go web UI library that writes components in Go and renders them via WebAssembly.",
     "gallium": "A WebView framework for building cross-platform desktop apps with Go and HTML/CSS/JS.",
     "giu": "A Go immediate-mode GUI library based on Dear ImGui, suited for tools and debug interfaces.",
     "goneovim": "A Qt-based graphical Neovim frontend written in Go, offering a modern editor UI.",
@@ -161,7 +160,9 @@
     "pythonnative": "Native Android and iOS apps written in Python: React-style function components and hooks over UIKit and Android widgets, plus a browser preview and headless testing.",
     "pam-native": "Native Android and iOS apps in PHP: a C reconciler drives UIKit and Android Views, with signal-based state, navigation, and UI-thread animation — no JS engine, no WebView.",
     "nsgo": "A cross-platform native UI engine in Go: app logic, the reactive graph, and flexbox layout run in Go, while each platform draws with its own native controls. Covers desktop, mobile, and web, with experimental HarmonyOS and WeChat/Douyin mini program and mini game targets.",
-    "lynx": "ByteDance's open-source cross-platform rendering engine: React-style components plus CSS, with each element mapped to a native view (`view` becomes an iOS UIView or Android ViewGroup). A dual-thread runtime paints the first screen while logic runs on the background thread. Targets Android, iOS, HarmonyOS, and the web — no WebView."
+    "lynx": "ByteDance's open-source cross-platform rendering engine: React-style components plus CSS, with each element mapped to a native view (`view` becomes an iOS UIView or Android ViewGroup). A dual-thread runtime paints the first screen while logic runs on the background thread. Targets Android, iOS, HarmonyOS, and the web — no WebView.",
+    "arkui-x": "OpenHarmony's ArkUI extended to Android and iOS: declarative UI in ArkTS, with a C++ backend engine and self-rendered pipeline for consistent output across platforms. OpenHarmony / HarmonyOS remain the primary targets; the code lives mainly in the Gitee organization, mirrored on GitHub.",
+    "uni-app-x": "DCloud's next-generation uni-app: Vue templates with JS / TS, rendered with native views on App targets rather than a WebView, covering Android, iOS, HarmonyOS, the web, and major mini programs. The older mode compiled UTS to each platform; the newer vapor mode uses JS for better rendering performance."
   },
   "tags": {
     "webview": {

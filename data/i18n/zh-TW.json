@@ -118,7 +118,6 @@
     "dxui": "Go 編寫的跨平台 GUI 框架，採用自繪渲染提供一致的介面風格。",
     "gotk3": "GTK 3 的 Go 語言綁定，可在 Go 中建立 GTK 原生桌面應用程式。",
     "cogent-core": "Go 編寫的全端應用程式框架，用一套程式碼建置桌面與 Web 應用程式，內建渲染引擎。",
-    "vugu": "受 Vue 啟發的 Go Web UI 程式庫，用 Go 編寫元件並在瀏覽器中渲染為 WebAssembly。",
     "gallium": "用 Go 和 HTML/CSS/JS 建置跨平台桌面應用程式的 WebView 框架。",
     "giu": "基於 Dear ImGui 的 Go 即時模式 GUI 程式庫，適合快速建置工具與偵錯介面。",
     "goneovim": "用 Go 和 Qt 編寫的 Neovim 圖形前端，提供現代編輯器介面。",
@@ -161,7 +160,9 @@
     "pythonnative": "在 Python 裡寫 Android / iOS 原生應用程式：React 式的函式元件與 hooks，UIKit 與 Android 原生控制項由 Swift / Kotlin 端承載，另有瀏覽器預覽與無頭測試。",
     "pam-native": "用 PHP 寫 Android / iOS 原生應用程式：以 C 撰寫的協調層驅動 UIKit 與 Android View，搭配訊號式狀態、導覽與 UI 執行緒動畫，不跑 JS 引擎也沒有 WebView。",
     "nsgo": "Go 寫的跨端原生 UI 引擎：應用邏輯、響應式圖與 flexbox 版面都在 Go 裡跑，介面交給各平台自己的原生控制項；涵蓋桌面、行動端和 Web，還實驗性支援鴻蒙以及微信、抖音等小程式和小遊戲。",
-    "lynx": "字節開源的跨端渲染引擎，用 React 式元件加 CSS 寫介面，元素一一對應到平台原生檢視（`view` → iOS UIView / Android ViewGroup），雙執行緒執行環境讓首屏先算繪、邏輯在背景執行緒跑；目標平台是 Android、iOS、鴻蒙和 Web，不套 WebView。"
+    "lynx": "字節開源的跨端渲染引擎，用 React 式元件加 CSS 寫介面，元素一一對應到平台原生檢視（`view` → iOS UIView / Android ViewGroup），雙執行緒執行環境讓首屏先算繪、邏輯在背景執行緒跑；目標平台是 Android、iOS、鴻蒙和 Web，不套 WebView。",
+    "arkui-x": "OpenHarmony 的 ArkUI 跨到 Android 與 iOS 的版本：用 ArkTS 的宣告式語法寫介面，C++ 後端引擎與自繪渲染管線確保各端表現一致；主戰場是 OpenHarmony / HarmonyOS，程式碼主要在 Gitee 組織下，也有 GitHub 鏡像。",
+    "uni-app-x": "DCloud 的下一代 uni-app：用 Vue 模板加 JS / TS 寫頁面，App 端走原生渲染而非 WebView，涵蓋 Android、iOS、鴻蒙、Web 與主流小程式；舊版用 UTS 編譯到各平台，新的蒸汽模式改用 JS 並提高渲染效能。"
   },
   "tags": {
     "webview": {

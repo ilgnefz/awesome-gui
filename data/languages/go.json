@@ -317,19 +317,6 @@
       "icon": "viva.svg"
     },
     {
-      "id": "vugu",
-      "name": "Vugu",
-      "homepage": "https://www.vugu.org/",
-      "repo": "vugu/vugu",
-      "tags": [
-        "webview",
-        "hybrid",
-        "web"
-      ],
-      "license": "MIT",
-      "icon": "vugu.png"
-    },
-    {
       "id": "wails",
       "name": "Wails",
       "homepage": "https://wails.io/",
