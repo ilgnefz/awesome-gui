@@ -1,8 +1,8 @@
-# awesome-gui-frameworks
+# Awesome Gui Frameworks
 
 > 语言：**简体中文** · [English](README.md)
 >
-> **官网：<https://ilgnefz.github.io/awesome-gui-frameworks/>** —— 浏览和分享请用这个地址；本仓库是它背后的数据源。
+> **官网：<https://ilgnefz.github.io/awesome-gui/>** —— 浏览和分享请用这个地址；本仓库是它背后的数据源。
 
 一份按编程语言分组的 GUI 框架索引——原生控件、自绘引擎、WebView 混合架构，每条附一句介绍、官网、仓库与实时 Star 数。
 
