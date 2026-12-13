@@ -67,7 +67,7 @@
     "scalafx": "JavaFX 的 Scala 包裝與 DSL，用函數式寫法描述介面與屬性綁定。",
     "glimmer-dsl-for-swt": "JRuby 上的宣告式 DSL，底層用 SWT 原生控制項，支援資料綁定與 MVP 結構。",
     "waft": "Rust 的跨平台 GUI 框架：內建 GPU 合成器（Metal / DX12 / Vulkan / WebGPU），提供 WinUI、Cupertino、Material 3 幾套設計系統，桌面、行動裝置、Web 與 WASI 共用一套程式碼。",
-    "codename-one": "一份 Java 程式碼編譯成 iOS、Android、桌面與 Web 原生應用程式，控制項與主題由框架自行繪製、隨封裝一起發佈。",
+    "codename-one": "一份 Java 或 Kotlin 程式碼編譯成 iOS、Android、桌面與 Web 原生應用程式，控制項與主題由框架自行繪製、隨封裝一起發佈。",
     "glint": "將 Web 渲染與 DOM/CSS 版面配置帶進原生 C++ 應用程式，資源與事件仍由 C++ 端掌控。",
     "ymgui": "面向嵌入式與裸機的 C99 GUI 庫：軟體光柵化、保留模式與分塊刷新，桌面開發與 MCU 螢幕共用同一套渲染程式碼。",
     "core-ui": "基於 Direct2D 硬體加速的 C 語言介面庫，提供 Fluent 2 風格的 29+ 控制項。",

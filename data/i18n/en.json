@@ -67,7 +67,7 @@
     "scalafx": "A Scala wrapper and DSL for JavaFX, describing interfaces and property bindings in a functional style.",
     "glimmer-dsl-for-swt": "A declarative DSL on JRuby backed by SWT native controls, with data binding and MVP structure.",
     "waft": "A cross-platform Rust GUI framework with its own GPU compositor (Metal / DX12 / Vulkan / WebGPU) and WinUI, Cupertino, and Material 3 design-system kits — one codebase for desktop, mobile, Web, and WASI.",
-    "codename-one": "One Java codebase compiled to native iOS, Android, desktop and web apps, with components and themes drawn by the framework itself instead of the OS.",
+    "codename-one": "One Java or Kotlin codebase compiled to native iOS, Android, desktop and web apps, with components and themes drawn by the framework itself instead of the OS.",
     "glint": "Brings web rendering and DOM/CSS layout into native C++ apps while resources and events stay on the C++ side.",
     "ymgui": "Embedded-first C99 GUI library with software rasterization, retained widgets and dirty-region redraw; one renderer for desktop and MCU displays.",
     "core-ui": "C UI library powered by hardware-accelerated Direct2D, with 29+ Fluent 2 style controls.",
