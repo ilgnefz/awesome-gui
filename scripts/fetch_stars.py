@@ -62,7 +62,7 @@ def collect_repos() -> tuple[list[str], list[str]]:
 def fetch_stars(repo: str, token: str | None) -> int:
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "awesome-gui-frameworks-star-bot",
+        "User-Agent": "awesome-gui-star-bot",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     if token:

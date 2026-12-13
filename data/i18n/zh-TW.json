@@ -158,7 +158,8 @@
     "perry": "用 Rust 寫的 TypeScript 編譯器，把 TS/JS 直接編譯成原生執行檔，不帶 Node 也不帶瀏覽器核心；配 SwiftUI 風格的宣告式 API，介面落到各平台原生控制項，桌面、手機、手錶與 TV 都能出包。",
     "pocketjs": "面向小裝置與老機器的 JS 原生 UI 執行環境：用 SolidJS 寫元件、QuickJS 跑邏輯，Rust 核心單執行緒做 flexbox 版面並逐像素繪製，沒有 DOM、CSS 引擎和 WebView；PSP、PS Vita、ESP32、電子墨水閱讀器上都跑過。",
     "pythonnative": "在 Python 裡寫 Android / iOS 原生應用程式：React 式的函式元件與 hooks，UIKit 與 Android 原生控制項由 Swift / Kotlin 端承載，另有瀏覽器預覽與無頭測試。",
-    "pam-native": "用 PHP 寫 Android / iOS 原生應用程式：以 C 撰寫的協調層驅動 UIKit 與 Android View，搭配訊號式狀態、導覽與 UI 執行緒動畫，不跑 JS 引擎也沒有 WebView。"
+    "pam-native": "用 PHP 寫 Android / iOS 原生應用程式：以 C 撰寫的協調層驅動 UIKit 與 Android View，搭配訊號式狀態、導覽與 UI 執行緒動畫，不跑 JS 引擎也沒有 WebView。",
+    "nsgo": "Go 寫的跨端原生 UI 引擎：應用邏輯、響應式圖與 flexbox 版面都在 Go 裡跑，介面交給各平台自己的原生控制項；涵蓋桌面、行動端和 Web，還實驗性支援鴻蒙以及微信、抖音等小程式和小遊戲。"
   },
   "tags": {
     "webview": {

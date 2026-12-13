@@ -169,7 +169,7 @@ Branch protection on `main` only blocks force pushes and deletions, not required
 
 ## Live site
 
-The site is served by GitHub Pages straight from `main`: **<https://ilgnefz.github.io/awesome-gui-frameworks/>**. There is no server-side build — the browser reads the JSON that `scripts/build_data.py` has generated, which is why every data PR must commit `data/frameworks.json` along with the source files. A merge to `main` goes live within a minute or so.
+The site is served by GitHub Pages straight from `main`: **<https://ilgnefz.github.io/awesome-gui/>**. There is no server-side build — the browser reads the JSON that `scripts/build_data.py` has generated, which is why every data PR must commit `data/frameworks.json` along with the source files. A merge to `main` goes live within a minute or so.
 
 To preview locally, run `python scripts/serve.py` and open <http://127.0.0.1:8003/>; it rebuilds whenever a source file changes and sends `no-store`, so a refresh always shows the current data.
 

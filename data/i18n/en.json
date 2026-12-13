@@ -158,7 +158,8 @@
     "perry": "A TypeScript compiler written in Rust that emits native executables — no Node, no bundled browser engine. A SwiftUI-style declarative API lands on each platform's real widgets, from desktop to phones, watches, and TV.",
     "pocketjs": "A native UI runtime for small and old devices: SolidJS components on a QuickJS guest, with a Rust core doing flexbox layout and drawing every pixel on one thread — no DOM, CSS engine, or WebView. It has booted on PSP, PS Vita, ESP32, and e-ink readers.",
     "pythonnative": "Native Android and iOS apps written in Python: React-style function components and hooks over UIKit and Android widgets, plus a browser preview and headless testing.",
-    "pam-native": "Native Android and iOS apps in PHP: a C reconciler drives UIKit and Android Views, with signal-based state, navigation, and UI-thread animation — no JS engine, no WebView."
+    "pam-native": "Native Android and iOS apps in PHP: a C reconciler drives UIKit and Android Views, with signal-based state, navigation, and UI-thread animation — no JS engine, no WebView.",
+    "nsgo": "A cross-platform native UI engine in Go: app logic, the reactive graph, and flexbox layout run in Go, while each platform draws with its own native controls. Covers desktop, mobile, and web, with experimental HarmonyOS and WeChat/Douyin mini program and mini game targets."
   },
   "tags": {
     "webview": {

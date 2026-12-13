@@ -270,6 +270,24 @@
       "icon": "my-go.svg"
     },
     {
+      "id": "nsgo",
+      "name": "NSGo",
+      "homepage": "https://nsgo.dev/",
+      "repo": "nsgo-dev/nsgo",
+      "tags": [
+        "native",
+        "declarative",
+        "windows",
+        "macos",
+        "linux",
+        "ios",
+        "android",
+        "web"
+      ],
+      "license": "Apache-2.0",
+      "icon": "nsgo.png"
+    },
+    {
       "id": "tk9.0",
       "name": "Tk9.0",
       "repo": "https://gitlab.com/cznic/tk9.0",

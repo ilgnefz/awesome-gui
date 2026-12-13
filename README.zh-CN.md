@@ -169,7 +169,7 @@ Windows 上用 `python` 或 `py` 都行；预览更省事的做法是直接双�
 
 ## 官网
 
-站点由 GitHub Pages 直接从 `main` 发布：**<https://ilgnefz.github.io/awesome-gui-frameworks/>**。服务端没有构建环节——浏览器读的是 `scripts/build_data.py` 已经生成好的 JSON，所以每个数据 PR 都必须把 `data/frameworks.json` 一起提交。合进 `main` 后一分钟内生效。
+站点由 GitHub Pages 直接从 `main` 发布：**<https://ilgnefz.github.io/awesome-gui/>**。服务端没有构建环节——浏览器读的是 `scripts/build_data.py` 已经生成好的 JSON，所以每个数据 PR 都必须把 `data/frameworks.json` 一起提交。合进 `main` 后一分钟内生效。
 
 本地预览跑 `python scripts/serve.py`，打开 <http://127.0.0.1:8003/>；源文件一改它就会重建，并带 `no-store`，刷新就能看到最新数据。
 
