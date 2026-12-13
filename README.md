@@ -2,7 +2,7 @@
 
 > Language: **English** · [简体中文](README.zh-CN.md)
 >
-> **Live site: <https://ilgnefz.github.io/awesome-gui-frameworks/>** — that is the site to browse and share; this repository is the data source behind it.
+> **Live site: <https://ilgnefz.github.io/awesome-gui/>** — that is the site to browse and share; this repository is the data source behind it.
 
 A GUI framework index grouped by programming language — native widgets, self-rendered engines, and WebView/hybrid — where every entry carries a one-line intro, a homepage, a repo, and a live star count.
 
