@@ -1536,6 +1536,22 @@
           "icon": "https://cdn.simpleicons.org/ionic"
         },
         {
+          "id": "lynx",
+          "name": "Lynx",
+          "homepage": "https://lynxjs.org/",
+          "repo": "lynx-family/lynx",
+          "tags": [
+            "native",
+            "declarative",
+            "android",
+            "ios",
+            "web"
+          ],
+          "license": "Apache-2.0",
+          "icon": "lynx.png",
+          "iconTone": "dark"
+        },
+        {
           "id": "neutralinojs",
           "name": "Neutralinojs",
           "homepage": "https://neutralino.js.org/",

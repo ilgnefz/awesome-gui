@@ -159,7 +159,8 @@
     "pocketjs": "面向小设备和老机器的 JS 原生 UI 运行时：SolidJS 写组件、QuickJS 跑逻辑，Rust 内核单线程做 flexbox 布局并逐像素绘制，没有 DOM、CSS 引擎和 WebView；PSP、PS Vita、ESP32、电子墨水阅读器上都跑过。",
     "pythonnative": "在 Python 里写 Android / iOS 原生应用：React 式的函数组件与 hooks，UIKit 和 Android 原生控件由 Swift / Kotlin 侧承载，另有浏览器预览和无头测试。",
     "pam-native": "用 PHP 写 Android / iOS 原生应用：C 写的协调层驱动 UIKit 与 Android View，配信号式状态、导航和 UI 线程动画，不跑 JS 引擎也没有 WebView。",
-    "nsgo": "Go 写的跨端原生 UI 引擎：应用逻辑、响应式图和 flexbox 布局都在 Go 里跑，界面交给各平台自己的原生控件；覆盖桌面、移动和 Web，还实验性支持鸿蒙以及微信、抖音等小程序和小游戏。"
+    "nsgo": "Go 写的跨端原生 UI 引擎：应用逻辑、响应式图和 flexbox 布局都在 Go 里跑，界面交给各平台自己的原生控件；覆盖桌面、移动和 Web，还实验性支持鸿蒙以及微信、抖音等小程序和小游戏。",
+    "lynx": "字节开源的跨端渲染引擎，用 React 式组件加 CSS 写界面，元素一一映射到平台原生视图（`view` → iOS UIView / Android ViewGroup），双线程运行时让首屏先渲染、逻辑在后台线程跑；目标平台是 Android、iOS、鸿蒙和 Web，不套 WebView。"
   },
   "tags": {
     "webview": {
