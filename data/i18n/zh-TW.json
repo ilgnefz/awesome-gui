@@ -217,6 +217,10 @@
       "label": "Android",
       "description": "Android 手機與平板"
     },
+    "harmonyos": {
+      "label": "鴻蒙",
+      "description": "HarmonyOS / OpenHarmony（華為鴻蒙與開源鴻蒙）"
+    },
     "web": {
       "label": "Web",
       "description": "瀏覽器 / WebAssembly"

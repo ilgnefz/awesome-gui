@@ -282,6 +282,7 @@
         "linux",
         "ios",
         "android",
+        "harmonyos",
         "web"
       ],
       "license": "Apache-2.0",

@@ -12,7 +12,8 @@
         "self-rendered",
         "declarative",
         "android",
-        "ios"
+        "ios",
+        "harmonyos"
       ],
       "license": "Apache-2.0",
       "icon": "arkui-x.png"
@@ -87,6 +88,7 @@
         "declarative",
         "android",
         "ios",
+        "harmonyos",
         "web"
       ],
       "license": "Apache-2.0",
@@ -228,6 +230,7 @@
         "declarative",
         "android",
         "ios",
+        "harmonyos",
         "web"
       ],
       "license": "Apache-2.0",

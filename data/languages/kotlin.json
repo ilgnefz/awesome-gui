@@ -49,6 +49,7 @@
         "declarative",
         "android",
         "ios",
+        "harmonyos",
         "web",
         "macos"
       ],

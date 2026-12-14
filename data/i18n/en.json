@@ -217,6 +217,10 @@
       "label": "Android",
       "description": "Android phones and tablets"
     },
+    "harmonyos": {
+      "label": "HarmonyOS",
+      "description": "Huawei HarmonyOS and OpenHarmony"
+    },
     "web": {
       "label": "Web",
       "description": "Browser / WebAssembly"

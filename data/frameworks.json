@@ -1,7 +1,7 @@
 {
   "meta": {
     "repo": "https://github.com/ilgnefz/awesome-gui",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "languages": [
     {
@@ -1257,6 +1257,7 @@
             "linux",
             "ios",
             "android",
+            "harmonyos",
             "web"
           ],
           "license": "Apache-2.0",
@@ -1471,7 +1472,8 @@
             "self-rendered",
             "declarative",
             "android",
-            "ios"
+            "ios",
+            "harmonyos"
           ],
           "license": "Apache-2.0",
           "icon": "arkui-x.png"
@@ -1546,6 +1548,7 @@
             "declarative",
             "android",
             "ios",
+            "harmonyos",
             "web"
           ],
           "license": "Apache-2.0",
@@ -1689,6 +1692,7 @@
             "declarative",
             "android",
             "ios",
+            "harmonyos",
             "web"
           ],
           "license": "Apache-2.0",
@@ -1747,6 +1751,7 @@
             "declarative",
             "android",
             "ios",
+            "harmonyos",
             "web",
             "macos"
           ],
