@@ -38,6 +38,23 @@
       "icon": "avalonia.svg"
     },
     {
+      "id": "awaui",
+      "name": "AwAUI",
+      "repo": "AwAUI/AwAUI",
+      "tags": [
+        "declarative",
+        "self-rendered",
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "license": "MIT",
+      "icon": "awaui.png"
+    },
+    {
       "id": "console-gui",
       "name": "ConsoleGUI",
       "repo": "TomaszRewak/C-sharp-console-gui-framework",
