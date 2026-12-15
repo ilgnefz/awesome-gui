@@ -586,10 +586,23 @@ main { padding: 30px clamp(22px, 4vw, 54px) 70px; outline: none; min-height: 40v
   .header-bar {
     position: fixed; top: 0; left: 0; right: 0; z-index: 70;
     padding: 10px 14px; gap: 10px;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid transparent;
+    background: transparent;
+    backdrop-filter: blur(0); -webkit-backdrop-filter: blur(0);
+    transition: background .24s ease, border-color .24s ease, backdrop-filter .24s ease, -webkit-backdrop-filter .24s ease;
+  }
+  /* 停在页面顶部时顶栏保持通透；向下滚过一段距离后再显示背景 */
+  .header-bar.is-scrolled {
+    border-bottom-color: var(--border);
     background: color-mix(in srgb, var(--bg-soft) 88%, transparent);
     backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
   }
+  /* 顶部时几个按钮也不画自己的底色，滚动后再补上（下拉展开时例外） */
+  .header-bar:not(.is-scrolled) .sidebar-toggle,
+  .header-bar:not(.is-scrolled) .locale-select:not(.is-open) .locale-trigger,
+  .header-bar:not(.is-scrolled) .btn-icon { background: transparent; }
+  .header-bar .sidebar-toggle,
+  .header-bar .btn-icon { transition: color .18s, border-color .18s, transform .18s, background .24s; }
   .sidebar-toggle {
     display: grid; place-items: center; flex: none;
     width: 40px; height: 40px; padding: 0; border-radius: 12px;

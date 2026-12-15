@@ -1072,23 +1072,26 @@
     });
   }
 
-  /* ---------------- 回到顶部 ---------------- */
+  /* ---------------- 回到顶部 / 移动端顶栏背景 ---------------- */
 
   function initBackToTop() {
     const button = $('#back-to-top');
-    if (!button) return;
+    const headerBar = $('.header-bar');
+    if (!button && !headerBar) return;
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let tick = false;
     const sync = () => {
       tick = false;
-      button.classList.toggle('is-visible', window.scrollY > 480);
+      if (button) button.classList.toggle('is-visible', window.scrollY > 480);
+      // 小屏顶栏：页面在顶部时保持通透，滚过一定距离后才加背景
+      if (headerBar) headerBar.classList.toggle('is-scrolled', window.scrollY > 24);
     };
     window.addEventListener('scroll', () => {
       if (tick) return;
       tick = true;
       requestAnimationFrame(sync);
     }, { passive: true });
-    button.addEventListener('click', () => {
+    if (button) button.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
     });
     sync();
