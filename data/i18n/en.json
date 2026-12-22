@@ -151,6 +151,7 @@
     "erlang-gui": "An experiment in building native GUIs from Erlang, with the Rust side owning windows and rendering.",
     "kernetile": "C++20 declarative UI in the Fluent 2 style with a SwiftUI/Flutter-like fluent DSL; pairs a GPU-compute renderer with a multi-threaded SIMD CPU tile rasterizer, in single-file apps around 700 KB.",
     "native-shell": "A cross-platform native UI framework in Rust: write the UI in TSX and it lands on each platform's own views (HTML on the web, character cells in a terminal), one codebase for desktop, mobile, and web.",
+    "openappui": "A general-purpose Rust desktop UI framework: Skia draws every widget and a wgpu compositor presents the frame, with Signal-based reactivity, virtualized data views, built-in accessibility and Fluent i18n, plus native DevTools and a headless test harness. One codebase builds native apps for macOS, Windows and Linux.",
     "eui-neo": "A declarative, self-rendered C++17 UI framework with GLFW/SDL2 windowing and OpenGL/Vulkan rendering; ships a scientific plotting module (curves, heatmaps, 3D volumes) aimed at desktop tools and instrument software.",
     "ratatui": "A Rust library for terminal UIs: lay out widgets cell by cell and run on any terminal through backends such as crossterm. Rich widget ecosystem and solid docs make it the go-to for TUI tools.",
     "bui": "Blender's interface engine pulled out into a standalone toolkit: Blender's own widgets plus an HTML/CSS and React/Svelte/Vue layer on top, with ready bindings for Rust, Python, C/C++, Lua, Ruby, C#, Go, and D.",

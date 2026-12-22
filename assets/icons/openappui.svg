@@ -1,0 +1,13 @@
+<svg class="mark" viewBox="-1.6 -1.6 67.2 67.2" width="25.2" height="25.2" aria-hidden="true">
+	<defs>
+		<mask id="oui-gap">
+			<rect x="-4" y="-4" width="72" height="72" fill="#fff"/>
+			<rect x="-4" y="25.4" width="72" height="10.2" fill="#000"/>
+		</mask>
+	</defs>
+	<circle cx="32" cy="32" r="31.24" fill="none" stroke="#2655da" stroke-width="4.5"/>
+	<g fill="#2655da" transform="translate(32 32) scale(0.9) translate(-32 -32)">
+		<path mask="url(#oui-gap)" d="M14.5 14H22V33.5A10 10 0 0 0 42 33.5V14H49.5V33.5A17.5 17.5 0 0 1 14.5 33.5Z"/>
+		<path d="M5 23H10V27.5H54V23H59V38H54V33.5H10V38H5Z"/>
+	</g>
+</svg>

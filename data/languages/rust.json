@@ -181,6 +181,21 @@
       "icon": "native-shell.svg"
     },
     {
+      "id": "openappui",
+      "name": "OpenAppUI",
+      "homepage": "https://openappui.com/",
+      "repo": "OpenAppUI/OpenAppUI",
+      "tags": [
+        "native",
+        "self-rendered",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "license": "Apache-2.0",
+      "icon": "openappui.svg"
+    },
+    {
       "id": "ratatui",
       "name": "Ratatui",
       "homepage": "https://ratatui.rs/",
