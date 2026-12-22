@@ -31,7 +31,7 @@
     "webview": "一個極小的跨平台 C/C++ 標頭檔函式庫，只做「開一個系統 WebView 視窗」，常被其他語言綁定作為底層。",
     "iup": "巴西 Tecgraf 出品的輕量跨平台工具包，綁定原生控制項，API 簡潔，適合小型桌面程序。",
     "avalonia": "跨平台 XAML 框架，用 Skia 自繪控制項，Windows/macOS/Linux/iOS/Android/WebAssembly 一套程式碼，WPF 開發者遷移成本最低。",
-    "awaui": "純 C# 實作的跨平台自繪 UI 引擎：以 .awaui 宣告式元件搭配標準 CSS 描述介面，內建軟體渲染器從幾何、描邊到漸層陰影全部自行繪製，並附 F12 偵錯工具；涵蓋桌面三平台、Android、iOS 與 WebAssembly。",
+    "awaui": "純 C# 實作的跨平台自繪 UI 引擎：以 .awaui 宣告式元件搭配標準 CSS 描述介面，內建軟體渲染器從幾何、描邊到漸層陰影全部自行繪製，並附 F12 偵錯工具；涵蓋桌面三平台、Android、iOS、鴻蒙與 WebAssembly。",
     "net-maui": "微軟官方跨平台原生 UI（Xamarin.Forms 的演進），把 Android/iOS/macOS/Windows 控制項統一到一套 XAML 與 C# 裡。",
     "uno-platform": "讓 WinUI/UWP 的 XAML 跑在 WebAssembly、行動端與桌面上，主打「WinUI 程式碼復用」，Web 端支援尤其完整。",
     "wpf": "Windows 桌面經典框架，XAML + 資料綁定 + DirectX 渲染，生態系與第三方控制項庫極為成熟，現已開源。",

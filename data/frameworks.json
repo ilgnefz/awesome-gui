@@ -766,6 +766,7 @@
           "id": "awaui",
           "name": "AwAUI",
           "repo": "AwAUI/AwAUI",
+          "homepage": "https://awaui.com/",
           "tags": [
             "declarative",
             "self-rendered",
@@ -774,6 +775,7 @@
             "linux",
             "android",
             "ios",
+            "harmonyos",
             "web"
           ],
           "license": "MIT",

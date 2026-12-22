@@ -31,7 +31,7 @@
     "webview": "A tiny cross-platform C/C++ header library that does one thing: open a system WebView window. Often used as the backend for bindings in other languages.",
     "iup": "A lightweight cross-platform toolkit from Tecgraf that binds native controls. Small API, well suited to compact desktop programs.",
     "avalonia": "A cross-platform XAML framework that draws its own controls with Skia. One codebase for Windows, macOS, Linux, iOS, Android and WebAssembly; the easiest migration path for WPF developers.",
-    "awaui": "A cross-platform self-rendered UI engine written entirely in C#: describe interfaces with declarative .awaui components and standard CSS, while its own software renderer draws everything from geometry and strokes to gradients and shadows. Includes built-in F12 DevTools and targets desktop, Android, iOS and WebAssembly.",
+    "awaui": "A cross-platform self-rendered UI engine written entirely in C#: describe interfaces with declarative .awaui components and standard CSS, while its own software renderer draws everything from geometry and strokes to gradients and shadows. Includes built-in F12 DevTools and targets desktop, Android, iOS, HarmonyOS and WebAssembly.",
     "net-maui": "Microsoft's official cross-platform native UI (the evolution of Xamarin.Forms), unifying Android, iOS, macOS and Windows controls behind one XAML and C# codebase.",
     "uno-platform": "Runs WinUI/UWP XAML on WebAssembly, mobile and desktop, focused on reusing WinUI code. Web support is especially complete.",
     "wpf": "The classic Windows desktop framework: XAML, data binding and DirectX rendering, with a very mature ecosystem of third-party controls. Now open source.",
