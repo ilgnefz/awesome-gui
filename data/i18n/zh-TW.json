@@ -3,7 +3,7 @@
   "meta": {
     "title": "Awesome GUI Frameworks",
     "subtitle": "按語言分類的圖形介面框架索引",
-    "description": "一份按程式語言整理的 GUI 框架索引"
+    "description": "按程式語言整理的 GUI 框架索引，收錄原生控制項、自繪引擎與 WebView/混合等跨平台圖形介面方案。"
   },
   "frameworks": {
     "tauri": "用 Rust 做後端、系統 WebView 做前端，前端可任選 React/Vue/Svelte。相比 Electron 體積和記憶體佔用都小得多，現已涵蓋桌面與行動端。",

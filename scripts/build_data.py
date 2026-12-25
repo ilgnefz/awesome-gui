@@ -14,7 +14,9 @@ data/frameworks.json 是生成物，不要直接编辑；改源文件后重新�
 """
 from __future__ import annotations
 
+import html
 import json
+import re
 from pathlib import Path
 
 from icon_tone import find_icon, tone_for
@@ -25,6 +27,8 @@ LANG_DIR = DATA_DIR / "languages"
 META_FILE = DATA_DIR / "meta.json"
 OUTPUT = DATA_DIR / "frameworks.json"
 ICON_DIR = ROOT / "assets" / "icons"
+INDEX_HTML = ROOT / "index.html"
+SITE_URL = "https://ilgnefz.github.io/awesome-gui/"
 
 
 def sort_key(name: str, identifier: str) -> tuple[str, str]:
@@ -119,9 +123,109 @@ def count_frameworks(skeleton: dict) -> tuple[int, int]:
     return len(where), sum(1 for langs in where.values() if len(langs) > 1)
 
 
+def _replace_block(text: str, name: str, content: str, indent: str = "  ") -> str:
+    pattern = rf"(<!-- SEO:{name}-START -->)[\s\S]*?(<!-- SEO:{name}-END -->)"
+    replacement = lambda m: f"{m.group(1)}\n{content}\n{indent}{m.group(2)}"
+    result, count = re.subn(pattern, replacement, text, count=1)
+    if count != 1:
+        raise SystemExit(f"index.html 缺少 SEO:{name} 标记块")
+    return result
+
+
+def write_seo(skeleton: dict) -> None:
+    """生成搜索引擎可索引的静态目录与元信息（随 frameworks.json 一起更新）。
+
+    静态目录放在 <main> 内，作为渐进增强：爬虫或禁用 JS 的浏览器能看到完整内容，
+    正常访问时 app.js 的 render() 会清空 <main> 并渲染交互界面，视觉不受影响。
+    """
+    total, _ = count_frameworks(skeleton)
+    meta = skeleton["meta"]
+    zh = json.loads((DATA_DIR / "i18n" / "zh-CN.json").read_text(encoding="utf-8"))
+    en = json.loads((DATA_DIR / "i18n" / "en.json").read_text(encoding="utf-8"))
+    description = html.escape((zh.get("meta") or {}).get("description") or "Awesome GUI frameworks index", quote=True)
+    description_en = (en.get("meta") or {}).get("description") or "A GUI framework index grouped by programming language."
+
+    # ---------- <head>：canonical / Open Graph / JSON-LD ----------
+    structured = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Awesome GUI Frameworks",
+        "description": description_en,
+        "url": SITE_URL,
+        "inLanguage": "zh-CN",
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": total,
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": index,
+                    "name": f"{lang.get('name', '?')} GUI frameworks",
+                    "item": f"{SITE_URL}#lang-{lang.get('id', '')}",
+                }
+                for index, lang in enumerate(skeleton["languages"], start=1)
+            ],
+        },
+    }
+    head = "\n".join([
+        f'  <link rel="canonical" href="{SITE_URL}">',
+        '  <meta property="og:type" content="website">',
+        '  <meta property="og:site_name" content="Awesome GUI Frameworks">',
+        '  <meta property="og:title" content="Awesome GUI Frameworks">',
+        f'  <meta property="og:description" content="{description}">',
+        f'  <meta property="og:url" content="{SITE_URL}">',
+        f'  <meta property="og:image" content="{SITE_URL}assets/og-image.png">',
+        '  <meta name="twitter:card" content="summary_large_image">',
+        '  <script type="application/ld+json">',
+        "  " + json.dumps(structured, ensure_ascii=False, indent=2).replace("\n", "\n  "),
+        '  </script>',
+    ])
+
+    # ---------- <main>：静态可索引目录 ----------
+    lines = [
+        '      <div id="seo-index">',
+        '        <h2>Awesome GUI Frameworks</h2>',
+        f'        <p>{description}</p>',
+    ]
+    for lang in skeleton["languages"]:
+        lines.append(f'        <section id="seo-lang-{html.escape(str(lang.get("id", "")), quote=True)}">')
+        lines.append(f'          <h3>{html.escape(str(lang.get("name", "?")))}</h3>')
+        lines.append('          <ul>')
+        for framework in lang.get("frameworks", []):
+            name = html.escape(str(framework.get("name", "?")))
+            repo = str(framework.get("repo") or "").strip()
+            if re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+                lines.append(f'            <li><a href="https://github.com/{html.escape(repo, quote=True)}" rel="nofollow">{name}</a></li>')
+            else:
+                lines.append(f'            <li>{name}</li>')
+        lines.append('          </ul>')
+        lines.append('        </section>')
+    lines.append('      </div>')
+    index = "\n".join(lines)
+
+    page = INDEX_HTML.read_text(encoding="utf-8")
+    page = _replace_block(page, "HEAD", head, "  ")
+    page = _replace_block(page, "INDEX", index, "        ")
+    INDEX_HTML.write_text(page, encoding="utf-8")
+
+    # ---------- 站点级文件 ----------
+    lastmod = str(meta.get("updated") or "")
+    (ROOT / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n",
+        encoding="utf-8",
+    )
+    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    sitemap += f"  <url>\n    <loc>{SITE_URL}</loc>\n"
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", lastmod):
+        sitemap += f"    <lastmod>{lastmod}</lastmod>\n"
+    sitemap += "    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>\n"
+    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+
+
 def main() -> int:
     skeleton = build_skeleton()
     OUTPUT.write_text(json.dumps(skeleton, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_seo(skeleton)
     total, multi = count_frameworks(skeleton)
     names = " · ".join(lang.get("name", "?") for lang in skeleton["languages"])
     print(f"已生成 {OUTPUT.relative_to(ROOT)}：语言 {len(skeleton['languages'])} · 框架 {total} · 多语言 {multi}")

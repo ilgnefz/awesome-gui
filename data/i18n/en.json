@@ -3,7 +3,7 @@
   "meta": {
     "title": "Awesome GUI Frameworks",
     "subtitle": "GUI frameworks, by language",
-    "description": "A GUI framework index grouped by programming language."
+    "description": "A GUI framework index grouped by programming language, covering native widgets, self-rendered engines, and WebView/hybrid cross-platform toolkits."
   },
   "frameworks": {
     "tauri": "Rust backend with a system WebView frontend; bring any React/Vue/Svelte stack. Far smaller binaries and lower memory use than Electron, now covering desktop and mobile.",

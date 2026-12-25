@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ilgnefz.github.io/awesome-gui/sitemap.xml
