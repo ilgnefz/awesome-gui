@@ -226,6 +226,22 @@
       "icon": "relm4.svg"
     },
     {
+      "id": "repose",
+      "name": "Repose",
+      "homepage": "https://mlm-games.github.io/repose/",
+      "repo": "mlm-games/repose",
+      "tags": [
+        "declarative",
+        "self-rendered",
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "web"
+      ],
+      "license": "MPL-2.0"
+    },
+    {
       "id": "slint",
       "name": "Slint",
       "homepage": "https://slint.dev/",

@@ -2441,6 +2441,22 @@
           "icon": "relm4.svg"
         },
         {
+          "id": "repose",
+          "name": "Repose",
+          "homepage": "https://mlm-games.github.io/repose/",
+          "repo": "mlm-games/repose",
+          "tags": [
+            "declarative",
+            "self-rendered",
+            "windows",
+            "macos",
+            "linux",
+            "android",
+            "web"
+          ],
+          "license": "MPL-2.0"
+        },
+        {
           "id": "windows-rs",
           "name": "Rust for Windows",
           "homepage": "https://microsoft.github.io/windows-docs-rs/",
