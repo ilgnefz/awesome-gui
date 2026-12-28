@@ -2395,6 +2395,18 @@
           "icon": "native-shell.svg"
         },
         {
+          "id": "ningora",
+          "name": "Ningora",
+          "repo": "NingJuXOX/ningora",
+          "tags": [
+            "immediate-mode",
+            "declarative",
+            "self-rendered",
+            "windows"
+          ],
+          "license": "MIT"
+        },
+        {
           "id": "openappui",
           "name": "OpenAppUI",
           "homepage": "https://openappui.com/",
