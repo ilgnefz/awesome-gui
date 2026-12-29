@@ -151,6 +151,7 @@
     "wxerlang": "Erlang/OTP 內建的 wx 模組，把 wxWidgets 原生元件帶進 Erlang，可做桌面工具與除錯介面。",
     "erlang-gui": "以 Erlang 撰寫原生 GUI 的實驗專案，視窗與算繪交給 Rust 端，介面仍在驗證階段。",
     "kernetile": "C++20 宣告式 UI，Fluent 2 風格元件配 SwiftUI/Flutter 式鏈式 DSL；內建 GPU Compute 與多執行緒 SIMD CPU 瓦片光柵器，單檔應用約 700 KB。",
+    "kwik-ui": "基於 C++26 Modules、QuickJS 與 Vulkan 的宣告式自繪 UI 框架：以 JS 宣告元件樹、Vulkan GPU 硬體加速繪製，C++ 核心低開銷；同倉提供 C++17 相容快照線，涵蓋 Windows、Linux（含 ARM/Wayland/DRM 裸屏）、Android 與鴻蒙，支援 .ui 熱重載與單執行檔位元組碼發布。",
     "native-shell": "以 Rust 撰寫的跨端原生 UI 框架，介面用 TSX 描述，落到各平台各自的檢視上（Web 輸出 HTML、終端出字元單元），一份程式碼涵蓋桌面、行動端與網頁。",
     "ningora": "面向 Windows 小工具的 Rust 介面庫：以 View 描述頁面、訊息驅動狀態更新，Direct2D / DirectWrite 自繪 Fluent 風格控制項，支援類 HTML+CSS 宣告式版面、DPI 適配、無視窗測試與 F2 版面檢查器，講究低體積與低佔用。",
     "openappui": "Rust 通用桌面 UI 框架，Skia 繪製元件、wgpu 合成上螢幕；提供 Signal 響應式狀態、虛擬化資料檢視、內建無障礙與 Fluent 國際化，附原生 DevTools 與無頭測試，一次編寫即可建置 macOS / Windows / Linux 原生應用程式。",

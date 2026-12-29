@@ -288,6 +288,21 @@
       "license": "MIT"
     },
     {
+      "id": "kwik-ui",
+      "name": "kwik-ui",
+      "repo": "yunzib/kwik-ui",
+      "tags": [
+        "declarative",
+        "self-rendered",
+        "windows",
+        "linux",
+        "android",
+        "harmonyos",
+        "embedded"
+      ],
+      "license": "MIT"
+    },
+    {
       "id": "lgi",
       "name": "Lgi",
       "homepage": "https://www.memecode.com/lgi/",
