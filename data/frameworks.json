@@ -496,7 +496,7 @@
         },
         {
           "id": "kwik-ui",
-          "name": "kwik-ui",
+          "name": "Kwik UI",
           "repo": "yunzib/kwik-ui",
           "tags": [
             "declarative",
