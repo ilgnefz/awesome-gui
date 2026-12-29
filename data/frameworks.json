@@ -916,6 +916,21 @@
           "icon": "winui.png"
         },
         {
+          "id": "wivaryn",
+          "name": "Wivaryn",
+          "homepage": "https://wivaryn-apps.github.io/wivaryn/",
+          "repo": "wivaryn-apps/wivaryn",
+          "tags": [
+            "webview",
+            "hybrid",
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "license": "MIT",
+          "icon": "wivaryn.png"
+        },
+        {
           "id": "wpf",
           "name": "WPF",
           "homepage": "https://learn.microsoft.com/dotnet/desktop/wpf/",

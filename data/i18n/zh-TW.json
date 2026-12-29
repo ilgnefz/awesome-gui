@@ -107,6 +107,7 @@
     "tgui-rs": "基於 wgpu 的跨平台 Rust GUI 框架，宣告式寫法搭配 GPU 渲染。",
     "gio-ui": "即時模式 Go UI，直接操作渲染指令，性能與套件體積控制出色，學習曲線相對陡一些。",
     "winui": "微軟 Windows 原生 UI 框架，提供 WinUI 3 控制項與 Fluent Design 風格，用於建置桌面應用程式。",
+    "wivaryn": "面向 .NET 8–11 的跨平台 Web 桌面應用框架：在原生視窗中以系統內建 WebView（Windows WebView2、macOS WKWebView、Linux WebKitGTK）執行 HTML/CSS/JS，提供托盤圖示、C# 與網頁雙向訊息通訊和 NativeAOT 單檔發布，無須打包 Chromium。",
     "console-gui": "基於終端字元繪製的 C# 主控台 GUI 框架，可在終端機裡建立視窗、按鈕等控制項。",
     "terminal.gui": "跨平台 .NET 終端機 UI 工具組，用字元在主控台繪製支援滑鼠的視窗與控制項。",
     "spectre-console": "用於建置漂亮主控台應用程式的 .NET 程式庫，支援表格、圖形、色彩與互動式提示。",

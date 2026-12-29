@@ -107,6 +107,7 @@
     "tgui-rs": "Cross-platform Rust GUI framework based on wgpu, with a declarative API and GPU rendering.",
     "gio-ui": "An immediate-mode Go UI that works directly with render commands. Excellent performance and binary size, with a steeper learning curve.",
     "winui": "Microsoft's native Windows UI framework, providing WinUI 3 controls and Fluent Design for desktop apps.",
+    "wivaryn": "A cross-platform web desktop app framework for .NET 8–11: runs HTML/CSS/JS inside native windows using the system WebView (WebView2 on Windows, WKWebView on macOS, WebKitGTK on Linux), with tray icons, two-way C#/JS messaging and NativeAOT single-file publishing — no bundled Chromium.",
     "console-gui": "A C# console GUI framework that draws widgets with terminal characters, supporting windows and buttons in the terminal.",
     "terminal.gui": "A cross-platform .NET terminal UI toolkit that draws windows and controls with mouse support in the console.",
     "spectre-console": "A .NET library for building beautiful console apps, with tables, charts, colors, and interactive prompts.",
