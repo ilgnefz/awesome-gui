@@ -1,4 +1,4 @@
-# Awesome Gui Frameworks
+# Awesome GUI Frameworks
 
 > Language: **English** · [简体中文](README.zh-CN.md)
 >
